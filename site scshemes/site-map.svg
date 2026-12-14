@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#7c8997"/>
+    </marker>
+    <style>
+      .title { font: bold 24px Arial, sans-serif; fill: #263445; }
+      .subtitle { font: 14px Arial, sans-serif; fill: #7a8792; }
+      .box { fill: #fff; stroke: #9aa8b6; stroke-width: 2; }
+      .home { fill: #eaf2fb; stroke: #5689bd; }
+      .mobile { fill: #f2f5f8; stroke: #9aa8b6; }
+      .label { font: bold 16px Arial, sans-serif; fill: #263445; }
+      .note { font: 13px Arial, sans-serif; fill: #7a8792; }
+      .line { stroke: #7c8997; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+      .dash { stroke: #5689bd; stroke-width: 2; stroke-dasharray: 6 5; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="1000" height="560" fill="#fff"/>
+  <text class="title" x="55" y="48">Diagram 1 — Site map and navigation</text>
+  <text class="subtitle" x="55" y="74">Kingdom of Heaven — planned one-page site structure</text>
+
+  <!-- Home page -->
+  <rect class="box home" x="400" y="105" width="200" height="75" rx="8"/>
+  <text class="label" x="500" y="137" text-anchor="middle">Home</text>
+  <text class="note" x="500" y="158" text-anchor="middle">index.html</text>
+
+  <!-- Navigation connectors -->
+  <path class="line" d="M500 180 V220"/>
+  <path d="M115 220 H885" stroke="#7c8997" stroke-width="2" fill="none"/>
+  <path class="line" d="M115 220 V270"/>
+  <path class="line" d="M269 220 V270"/>
+  <path class="line" d="M423 220 V270"/>
+  <path class="line" d="M577 220 V270"/>
+  <path class="line" d="M731 220 V270"/>
+  <path class="line" d="M885 220 V270"/>
+
+  <!-- One-page sections -->
+  <rect class="box" x="45" y="270" width="140" height="75" rx="8"/>
+  <text class="label" x="115" y="302" text-anchor="middle">Home</text>
+  <text class="note" x="115" y="324" text-anchor="middle">page section</text>
+
+  <rect class="box" x="199" y="270" width="140" height="75" rx="8"/>
+  <text class="label" x="269" y="302" text-anchor="middle">About</text>
+  <text class="note" x="269" y="324" text-anchor="middle">page section</text>
+
+  <rect class="box" x="353" y="270" width="140" height="75" rx="8"/>
+  <text class="label" x="423" y="302" text-anchor="middle">Characters</text>
+  <text class="note" x="423" y="324" text-anchor="middle">page section</text>
+
+  <rect class="box" x="507" y="270" width="140" height="75" rx="8"/>
+  <text class="label" x="577" y="302" text-anchor="middle">Actors</text>
+  <text class="note" x="577" y="324" text-anchor="middle">page section</text>
+
+  <rect class="box" x="661" y="270" width="140" height="75" rx="8"/>
+  <text class="label" x="731" y="302" text-anchor="middle">Places</text>
+  <text class="note" x="731" y="324" text-anchor="middle">page section</text>
+
+  <rect class="box" x="815" y="270" width="140" height="75" rx="8"/>
+  <text class="label" x="885" y="302" text-anchor="middle">Director Cut</text>
+  <text class="note" x="885" y="324" text-anchor="middle">page section</text>
+
+  <!-- Mobile navigation -->
+  <rect class="box mobile" x="335" y="400" width="330" height="90" rx="8"/>
+  <text class="label" x="500" y="433" text-anchor="middle">Mobile navigation</text>
+  <text class="note" x="500" y="456" text-anchor="middle">hamburger button opens the navigation links</text>
+  <text class="note" x="500" y="476" text-anchor="middle">Mobile menu state</text>
+  <path class="dash" d="M500 400 C500 375 500 365 500 345"/>
+
+  <!-- Note -->
+  <rect x="55" y="510" width="890" height="34" rx="5" fill="#f7f8fa" stroke="#d1d8df"/>
+  <text class="note" x="72" y="532">The current HTML contains the navigation only; add section content and matching link targets to complete this structure.</text>
+</svg>

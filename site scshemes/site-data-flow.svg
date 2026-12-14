@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#738397"/>
+    </marker>
+    <style>
+      .title { font: bold 25px Arial, sans-serif; fill: #1f2937; }
+      .subtitle { font: 15px Arial, sans-serif; fill: #667085; }
+      .column { font: bold 13px Arial, sans-serif; fill: #3973a8; letter-spacing: 1px; }
+      .box { fill: #f7f9fc; stroke: #aab6c4; stroke-width: 2; }
+      .blue { fill: #eaf2fb; stroke: #5988bb; }
+      .green { fill: #edf6f0; stroke: #58a17b; }
+      .label { font: bold 17px Arial, sans-serif; fill: #263445; }
+      .note { font: 14px Arial, sans-serif; fill: #768391; }
+      .arrow { stroke: #738397; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="1000" height="520" fill="#ffffff"/>
+  <text class="title" x="55" y="50">How data moves through the site</text>
+  <text class="subtitle" x="55" y="78">Kingdom of Heaven — browser-side page flow</text>
+
+  <text class="column" x="65" y="125">SITE FILES</text>
+  <text class="column" x="390" y="125">BROWSER</text>
+  <text class="column" x="710" y="125">WHAT THE VISITOR SEES</text>
+
+  <!-- Flow arrows -->
+  <path class="arrow" d="M300 185 L385 205"/>
+  <path class="arrow" d="M300 285 L385 230"/>
+  <path class="arrow" d="M300 385 L385 340"/>
+  <path class="arrow" d="M625 210 L705 210"/>
+  <path class="arrow" d="M625 340 L705 340"/>
+  <path class="arrow" d="M705 255 C675 285 675 340 625 340"/>
+
+  <!-- Site files -->
+  <rect class="box blue" x="55" y="150" width="245" height="70" rx="9"/>
+  <text class="label" x="177" y="180" text-anchor="middle">index.html</text>
+  <text class="note" x="177" y="202" text-anchor="middle">page structure and navigation</text>
+
+  <rect class="box" x="55" y="250" width="245" height="70" rx="9"/>
+  <text class="label" x="177" y="280" text-anchor="middle">style.css</text>
+  <text class="note" x="177" y="302" text-anchor="middle">layout, colors, and styling</text>
+
+  <rect class="box" x="55" y="350" width="245" height="70" rx="9"/>
+  <text class="label" x="177" y="380" text-anchor="middle">script.js</text>
+  <text class="note" x="177" y="402" text-anchor="middle">hamburger menu interaction</text>
+
+  <!-- Browser actions -->
+  <rect class="box" x="385" y="170" width="240" height="90" rx="9"/>
+  <text class="label" x="505" y="205" text-anchor="middle">Build the page</text>
+  <text class="note" x="505" y="230" text-anchor="middle">HTML + CSS are loaded</text>
+
+  <rect class="box" x="385" y="300" width="240" height="80" rx="9"/>
+  <text class="label" x="505" y="333" text-anchor="middle">Handle menu click</text>
+  <text class="note" x="505" y="357" text-anchor="middle">JavaScript responds</text>
+
+  <!-- Visitor sees -->
+  <rect class="box green" x="705" y="170" width="240" height="90" rx="9"/>
+  <text class="label" x="825" y="205" text-anchor="middle">Kingdom of Heaven</text>
+  <text class="note" x="825" y="230" text-anchor="middle">page appears in the browser</text>
+
+  <rect class="box green" x="705" y="300" width="240" height="80" rx="9"/>
+  <text class="label" x="825" y="333" text-anchor="middle">Navigation links</text>
+  <text class="note" x="825" y="357" text-anchor="middle">shown or hidden by the menu</text>
+
+  <text class="note" x="705" y="285">hamburger button click</text>
+  <text class="note" x="55" y="470">This page runs in the browser; the shown HTML does not connect to a server or database.</text>
+</svg>

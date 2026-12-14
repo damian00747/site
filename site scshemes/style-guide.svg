@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="880" viewBox="0 0 1100 880">
+  <defs>
+    <style>
+      .title{font:bold 24px Arial,sans-serif;fill:#1D2733}
+      .sub{font:13px Arial,sans-serif;fill:#69727c}
+      .head{font:bold 16px Arial,sans-serif;fill:#1D2733}
+      .label{font:bold 13px Arial,sans-serif;fill:#1D2733}
+      .body{font:13px Arial,sans-serif;fill:#1D2733}
+      .small{font:11px Arial,sans-serif;fill:#69727c}
+      .italic{font:italic 11px Arial,sans-serif;fill:#69727c}
+      .panel{fill:#fff;stroke:#D7D0C3;stroke-width:1.5}
+      .rule{stroke:#D7D0C3;stroke-width:1}
+      .gold{fill:#C49A4A}
+      .navy{fill:#1D2733}
+    </style>
+  </defs>
+
+  <rect width="1100" height="880" fill="#F5F1E8"/>
+  <text class="title" x="50" y="43">Style guide — Kingdom of Heaven</text>
+  <text class="sub" x="50" y="66">Choose these design rules once, then reuse them throughout the site.</text>
+
+  <!-- Palette -->
+  <rect class="panel" x="50" y="90" width="490" height="205" rx="8"/>
+  <text class="head" x="70" y="120">1. Palette — maximum 5 colours</text>
+
+  <rect x="70" y="140" width="78" height="54" rx="5" fill="#1D2733"/>
+  <rect x="160" y="140" width="78" height="54" rx="5" fill="#C49A4A"/>
+  <rect x="250" y="140" width="78" height="54" rx="5" fill="#F5F1E8" stroke="#D7D0C3"/>
+  <rect x="340" y="140" width="78" height="54" rx="5" fill="#D7D0C3"/>
+  <rect x="430" y="140" width="78" height="54" rx="5" fill="#A83A32"/>
+
+  <text class="label" x="70" y="215">Ink</text>
+  <text class="small" x="70" y="232">#1D2733</text>
+  <text class="small" x="70" y="248">main text</text>
+
+  <text class="label" x="160" y="215">Accent</text>
+  <text class="small" x="160" y="232">#C49A4A</text>
+  <text class="small" x="160" y="248">gold highlights</text>
+
+  <text class="label" x="250" y="215">Background</text>
+  <text class="small" x="250" y="232">#F5F1E8</text>
+  <text class="small" x="250" y="248">page background</text>
+
+  <text class="label" x="340" y="215">Lines</text>
+  <text class="small" x="340" y="232">#D7D0C3</text>
+  <text class="small" x="340" y="248">borders, dividers</text>
+
+  <text class="label" x="430" y="215">Alert</text>
+  <text class="small" x="430" y="232">#A83A32</text>
+  <text class="small" x="430" y="248">errors only</text>
+  <text class="italic" x="70" y="277">Check text/background contrast; use the gold colour for accents, not long text.</text>
+
+  <!-- Type -->
+  <rect class="panel" x="560" y="90" width="490" height="205" rx="8"/>
+  <text class="head" x="580" y="120">2. Typography — maximum 2 font families</text>
+  <text x="585" y="160" style="font:bold 30px Georgia,serif;fill:#1D2733">Aa</text>
+  <text class="body" x="645" y="153">Headings — Georgia, 30 px / 24 px</text>
+  <text class="small" x="645" y="170">Film-inspired display style</text>
+
+  <text x="585" y="205" style="font:16px Arial,sans-serif;fill:#1D2733">Aa</text>
+  <text class="body" x="645" y="200">Body — Arial, 16 px</text>
+  <text class="small" x="645" y="217">Paragraphs and section content</text>
+
+  <text x="585" y="247" style="font:12px Arial,sans-serif;fill:#1D2733">Aa</text>
+  <text class="body" x="645" y="245">Small — Arial, 12–14 px</text>
+  <text class="small" x="645" y="263">Captions, image credits, navigation notes</text>
+
+  <!-- Components -->
+  <rect class="panel" x="50" y="315" width="490" height="190" rx="8"/>
+  <text class="head" x="70" y="345">3. Component states — define all five</text>
+
+  <rect x="70" y="365" width="82" height="36" rx="6" fill="#1D2733"/>
+  <text x="111" y="388" text-anchor="middle" style="font:bold 12px Arial;fill:#F5F1E8">Link</text>
+  <rect x="164" y="365" width="82" height="36" rx="6" fill="#C49A4A"/>
+  <text x="205" y="388" text-anchor="middle" style="font:bold 12px Arial;fill:#1D2733">Hover</text>
+  <rect x="258" y="365" width="82" height="36" rx="6" fill="#1D2733" stroke="#C49A4A" stroke-width="3"/>
+  <text x="299" y="388" text-anchor="middle" style="font:bold 12px Arial;fill:#F5F1E8">Focus</text>
+  <rect x="352" y="365" width="82" height="36" rx="6" fill="#C49A4A"/>
+  <text x="393" y="388" text-anchor="middle" style="font:bold 12px Arial;fill:#1D2733">Active</text>
+  <rect x="446" y="365" width="74" height="36" rx="6" fill="#D7D0C3"/>
+  <text x="483" y="388" text-anchor="middle" style="font:bold 12px Arial;fill:#69727c">Disabled</text>
+
+  <text class="small" x="111" y="420" text-anchor="middle">normal</text>
+  <text class="small" x="205" y="420" text-anchor="middle">hover</text>
+  <text class="small" x="299" y="420" text-anchor="middle">keyboard</text>
+  <text class="small" x="393" y="420" text-anchor="middle">selected</text>
+  <text class="small" x="483" y="420" text-anchor="middle">unavailable</text>
+
+  <text class="body" x="70" y="455">Use the same states for navigation links and buttons.</text>
+  <text class="small" x="70" y="477">Keep the focus outline visible for keyboard users.</text>
+
+  <!-- Spacing -->
+  <rect class="panel" x="560" y="315" width="490" height="190" rx="8"/>
+  <text class="head" x="580" y="345">4. Spacing scale — base unit 8 px</text>
+
+  <rect x="590" y="430" width="38" height="8" rx="3" fill="#C49A4A"/>
+  <rect x="655" y="418" width="48" height="16" rx="3" fill="#C49A4A"/>
+  <rect x="730" y="406" width="58" height="28" rx="3" fill="#C49A4A"/>
+  <rect x="815" y="394" width="68" height="40" rx="3" fill="#C49A4A"/>
+  <rect x="910" y="380" width="78" height="54" rx="3" fill="#C49A4A"/>
+
+  <text class="label" x="609" y="458" text-anchor="middle">8 px</text>
+  <text class="label" x="679" y="458" text-anchor="middle">16 px</text>
+  <text class="label" x="759" y="458" text-anchor="middle">24 px</text>
+  <text class="label" x="849" y="458" text-anchor="middle">32 px</text>
+  <text class="label" x="949" y="458" text-anchor="middle">48 px</text>
+  <text class="small" x="580" y="484">Use these values for gaps, padding, and margins; avoid arbitrary spacing.</text>
+
+  <!-- Breakpoints -->
+  <rect class="panel" x="50" y="525" width="1000" height="165" rx="8"/>
+  <text class="head" x="70" y="555">5. Breakpoints and layout behaviour</text>
+  <line x1="80" y1="590" x2="1018" y2="590" stroke="#8994a0" stroke-width="2"/>
+
+  <circle cx="95" cy="590" r="5" fill="#C49A4A"/>
+  <circle cx="290" cy="590" r="5" fill="#C49A4A"/>
+  <circle cx="485" cy="590" r="5" fill="#C49A4A"/>
+  <circle cx="680" cy="590" r="5" fill="#C49A4A"/>
+  <circle cx="875" cy="590" r="5" fill="#C49A4A"/>
+
+  <text class="label" x="80" y="580">320–479 px</text>
+  <text class="label" x="275" y="580">480–767 px</text>
+  <text class="label" x="470" y="580">768–1023 px</text>
+  <text class="label" x="665" y="580">1024–1439 px</text>
+  <text class="label" x="860" y="580">1440+ px</text>
+
+  <text class="label" x="80" y="615">Mobile</text>
+  <text class="small" x="80" y="635">1 column; hamburger menu</text>
+  <text class="small" x="80" y="651">content stacked vertically</text>
+
+  <text class="label" x="275" y="615">Large mobile</text>
+  <text class="small" x="275" y="635">1 column; menu remains compact</text>
+  <text class="small" x="275" y="651">images scale to screen width</text>
+
+  <text class="label" x="470" y="615">Tablet</text>
+  <text class="small" x="470" y="635">wider content; menu may expand</text>
+  <text class="small" x="470" y="651">sections use more horizontal space</text>
+
+  <text class="label" x="665" y="615">Laptop</text>
+  <text class="small" x="665" y="635">horizontal navigation</text>
+  <text class="small" x="665" y="651">content width kept readable</text>
+
+  <text class="label" x="860" y="615">Desktop</text>
+  <text class="small" x="860" y="635">centered, capped content width</text>
+  <text class="small" x="860" y="651">avoid overly long text lines</text>
+
+  <text class="italic" x="70" y="677">Start with the mobile layout, then add wider-screen rules.</text>
+
+  <!-- Deliverables -->
+  <rect x="50" y="710" width="1000" height="130" rx="8" fill="#fff" stroke="#D7D0C3" stroke-width="1.5"/>
+  <text class="head" x="70" y="740">Design checklist for this site</text>
+
+  <text class="body" x="80" y="770">□ Mobile and desktop wireframes</text>
+  <text class="body" x="80" y="795">□ Palette, type scale, spacing scale</text>
+  <text class="body" x="80" y="820">□ Navigation states, including hamburger open</text>
+
+  <text class="body" x="555" y="770">□ Home, About, Characters, Actors sections</text>
+  <text class="body" x="555" y="795">□ Places and Director Cut sections</text>
+  <text class="body" x="555" y="820">□ Responsive layout checked at each breakpoint</text>
+</svg>
